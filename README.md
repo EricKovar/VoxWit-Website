@@ -1,5 +1,17 @@
 # VoxWit Landing Page
 
+## Production sites and source
+
+| Site | Production repository | Vercel project |
+| --- | --- | --- |
+| [Marketing site](https://www.voxwit.com/) | [`BuildVoxWitV2Website`](https://github.com/EricKovar/BuildVoxWitV2Website) | [`build-vox-wit-v2-website`](https://vercel.com/eric-4743s-projects/build-vox-wit-v2-website) |
+| [Main app](https://app.voxwit.com/) | [`voxwit-app`](https://github.com/EricKovar/voxwit-app) | [`voxwit-app`](https://vercel.com/eric-4743s-projects/voxwit-app) |
+| [Individual app](https://try.voxwit.com/) | [`voxwit-individual`](https://github.com/EricKovar/voxwit-individual) | [`voxwit-individual`](https://vercel.com/eric-4743s-projects/voxwit-individual) |
+
+These Vercel projects publish production builds from `main`.
+
+This repository contains the earlier marketing site, available at [its separate Vercel URL](https://vox-wit-website.vercel.app/).
+
 Modern Next.js + Tailwind landing page for VoxWit, an AI writing copilot that helps founders, PMs, consultants, creators, and marketers write LinkedIn posts people actually enjoy reading.
 
 ## Tech Stack
